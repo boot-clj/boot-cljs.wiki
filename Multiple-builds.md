@@ -40,28 +40,3 @@ The example above would result in the following CLJS namespace, `js/index.cljs`:
 
 The result would be compiled to `js/index.js`. This is the JS script you'd add
 to the application's HTML file via a `<script>` tag.
-
-### Preamble and Externs Files
-
-Jars with `deps.cljs`, like the ones provided by [cljsjs][cljsjs] can
-be used to supply Javascript libraries. If you need to use local js files
-you can manually create deps.cljs in your local project:
-
-src/deps.cljs:
-```clj
-{:foreign-libs [{:file "bar.js"
-                 :provides ["foo.bar"]}]
- :externs ["bar.ext.js"]}
-```
-
-src/bar.js:
-```js
-function foo() {
-  console.log("Hello world from local js");
-}
-```
-
-src/bar.ext.js:
-```js
-foo = function() {};
-```
