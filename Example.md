@@ -23,7 +23,7 @@ And add the following contents to `build.boot`:
 Then in a terminal:
 
 ```bash
-boot cljs -s
+boot cljs -s -- target
 ```
 
 The compiled JavaScript file will be `target/main.js`.
@@ -31,7 +31,7 @@ The compiled JavaScript file will be `target/main.js`.
 Compile with advanced optimizations and source maps:
 
 ```bash
-boot cljs -sO advanced
+boot cljs -sO advanced -- target
 ```
 
 ### Further Reading
