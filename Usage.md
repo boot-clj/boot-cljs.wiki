@@ -84,6 +84,8 @@ to the compiler on its own. However, options can be provided via the `-c` or
 boot cljs -c '{:target :nodejs}'
 ```
 
+NOTE that the CLJS compiler's `:output-to` and `:output-dir` options will be overridden by the `cljs` task.  These options are determined by the name and location of a `.cljs.edn`.  By default the `cljs` task will automatically create a `main.cljs.edn` file in the root of the fileset, which will result in a `main.js` in the root of the output directory.
+
 ### Incremental Builds
 
 You can run boot such that it watches source files for changes and recompiles
