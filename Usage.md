@@ -40,6 +40,17 @@ boot cljs -O advanced
 The default level is `none`, which bypasses the Closure compiler completely.
 This is handy for development work because it's very fast.
 
+Note that the compilation process generates the `main.out` folder in any of 
+the `optimizations` settings. In case of `:advanced`, though, `main.js` will
+already contain all you need for deployment.
+
+Therefore in production builds you can either skip the upload or better filter
+it out using `sift` 
+
+```
+(sift :include #{#"\.out"} :invert true)
+```
+
 ### Same HTML for Development and Production
 
 The HTML file will always need to have a `<script>` tag to load the compiled
