@@ -41,11 +41,11 @@ The default level is `none`, which bypasses the Closure compiler completely.
 This is handy for development work because it's very fast.
 
 Note that the compilation process generates the `main.out` folder in any of 
-the `optimizations` settings. In case of `:advanced`, though, `main.js` will
-already contain all you need for deployment.
+the `optimizations` settings. For source maps to work you need both `main.out`
+and `main.js.map` in your served folder.
 
-Therefore in production builds you can either skip the upload or better filter
-it out using `sift` 
+In case you do not need source maps however, you can either skip the upload
+or better filter the folder out using `sift`:
 
 ```
 (sift :include #{#"\.out"} :invert true)
