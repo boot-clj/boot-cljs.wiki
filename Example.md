@@ -37,6 +37,6 @@ boot cljs -sO advanced -- target
 ### Further Reading
 
 - For an example project with a local web server, CLJS REPL, and live-reload,
-check out [boot-cljs-example]!
+check out [boot-cljs-example](https://github.com/adzerk/boot-cljs-example)!
 - [Saapas example project](https://github.com/Deraen/saapas)
 - [Tenzing project template](https://github.com/martinklepsch/tenzing)
