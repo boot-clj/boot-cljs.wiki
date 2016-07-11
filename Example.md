@@ -15,7 +15,7 @@ And add the following contents to `build.boot`:
 (set-env!
   :source-paths    #{"src"}
   :resource-paths    #{"html"}
-  :dependencies '[[adzerk/boot-cljs "0.0-X-Y" :scope "test"]])
+  :dependencies ''[[adzerk/boot-cljs "0.0-X-Y" :scope "test"]])
 
 (require '[adzerk.boot-cljs :refer :all])
 ```
