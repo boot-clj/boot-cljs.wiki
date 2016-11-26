@@ -184,3 +184,6 @@ src/bar.ext.js:
 ```js
 foo = function() {};
 ```
+
+these files should be in the source tree (likely `src/` or `src/cljs`), you can see an example
+[here](https://github.com/Deraen/saapas/tree/master/src/cljs).
