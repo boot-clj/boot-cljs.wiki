@@ -2,6 +2,6 @@ Boot has many differences to Leiningen which influence how Boot-cljs works. This
 
 ## `:output-wrapper` default value
 
-Default value for `:output-wrapper` option is `false` in ClojureScript compiler. Cljsbuild has default value `true`. This can cause differences with [advanced optimized code and external JavaScript](https://github.com/adzerk-oss/boot-cljs/wiki/Troubleshooting#problems-with-advanced-optimized-code-and-external-javascript)
+Default value for `:output-wrapper` option is `false` in ClojureScript compiler. Cljsbuild has default value `true`. This can cause differences with [advanced optimized code and external JavaScript](https://github.com/adzerk-oss/boot-cljs/wiki/Namespace-pollution)
 
 https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper
