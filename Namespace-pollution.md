@@ -2,6 +2,10 @@ By default, the Google Closure compiler and, by extension, the ClojureScript com
 
 For example, with advanced optimizations, Closure picks two-letter combinations like `window.fb` and `window.dt`, clobbering functions defined in popular frameworks. This results in hard-to-trace JavaScript errors. What's more, these problems can appear seemingly out of the blue as the result of unrelated changes which accidentally affect Closure's naming scheme.
 
+Not that this is not problem when all code in the project is processed by the Closure compiler. However, external libraries, including many libraries provided by [Cljsjs](http://cljsjs.github.io/), suffer from this issue, whether included as an external `<script>` tag or using the `foreign-libs` parameter.
+
+## Solution
+
 When working with boot-cljs, the solution is to set the `:output-wrapper` compiler option to `true`. For example, your `main.edn` may look like this:
 
 ```clojure
