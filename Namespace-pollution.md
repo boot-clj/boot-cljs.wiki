@@ -11,6 +11,6 @@ When working with boot-cljs, the solution is to set the `:output-wrapper` compil
                     :output-wrapper true}}
 ```
 
-See the Google Closure [FAQ item](https://github.com/google/closure-compiler/wiki/FAQ#when-using-advanced-optimizations-closure-compiler-adds-new-variables-to-the-global-scope-how-do-i-make-sure-my-variables-dont-collide-with-other-scripts-on-the-page) for more details.
+See the Google Closure [FAQ item](https://github.com/google/closure-compiler/wiki/FAQ#when-using-advanced-optimizations-closure-compiler-adds-new-variables-to-the-global-scope-how-do-i-make-sure-my-variables-dont-collide-with-other-scripts-on-the-page) and the [ClojureScript wiki](https://github.com/clojure/clojurescript/wiki/Compiler-Options#output-wrapper) for more details.
 
 Note that currently `:output-wrapper true` cannot be used with `:optimizations :whitespace` ([ticket](http://dev.clojure.org/jira/browse/CLJS-510)).
