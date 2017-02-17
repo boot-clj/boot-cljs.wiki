@@ -2,7 +2,7 @@
 To build the `boot-cljs` JAR and install to your local Maven repository:
 
 ```bash
-boot build-jar
+boot build
 ```
 
 To start a repl server and build and install the JAR after each change:
