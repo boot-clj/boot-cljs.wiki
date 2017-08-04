@@ -12,6 +12,10 @@
     - The state of target directory is unknown when Boot is running. It is mainly intended to be used to write build artifacts (JARs).
     - Target directory is shared state, when using it you can't run several processes using the same dir. Classpath is separate for each process.
 
+## Boot-alt-http
+
+https://github.com/metosin/boot-alt-test
+
 ## Ring
 
 Use resource-handler / Compojure resources route to serve files from classpath.
