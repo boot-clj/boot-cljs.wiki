@@ -6,6 +6,8 @@ Not that this is not problem when all code in the project is processed by the Cl
 
 ## Solution
 
+**`:output-wrapper` is enabled default for optimized builds since version 2.1.**
+
 When working with boot-cljs, the solution is to set the `:output-wrapper` compiler option to `true`. For example, your `main.edn` may look like this:
 
 ```clojure
